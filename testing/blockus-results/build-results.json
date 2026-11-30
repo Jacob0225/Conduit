@@ -1,0 +1,47 @@
+[
+  {
+    "group": "1.21.1",
+    "exit_code": 0,
+    "log": "testing/blockus-results/build-1.21.1.log"
+  },
+  {
+    "group": "1.21.4",
+    "exit_code": 0,
+    "log": "testing/blockus-results/build-1.21.4.log"
+  },
+  {
+    "group": "1.21.5",
+    "exit_code": 0,
+    "log": "testing/blockus-results/build-1.21.5.log"
+  },
+  {
+    "group": "1.21.8",
+    "exit_code": 0,
+    "log": "testing/blockus-results/build-1.21.8.log"
+  },
+  {
+    "group": "1.21.10",
+    "exit_code": 0,
+    "log": "testing/blockus-results/build-1.21.10.log"
+  },
+  {
+    "group": "1.21.11",
+    "exit_code": 0,
+    "log": "testing/blockus-results/build-1.21.11.log"
+  },
+  {
+    "group": "26.1.x",
+    "exit_code": 0,
+    "log": "testing/blockus-results/build-26.1.x.log"
+  },
+  {
+    "group": "26.2",
+    "exit_code": 0,
+    "log": "testing/blockus-results/build-26.2.log"
+  },
+  {
+    "group": "26.3",
+    "exit_code": 0,
+    "log": "testing/blockus-results/build-26.3.log"
+  }
+]

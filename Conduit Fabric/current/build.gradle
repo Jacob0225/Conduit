@@ -1,0 +1,92 @@
+import groovy.json.JsonSlurper
+
+buildscript {
+    repositories {
+        maven { url = 'https://maven.fabricmc.net/' }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+    dependencies { classpath 'net.fabricmc:fabric-loom:1.15.5' }
+}
+
+def root = file('../..')
+def matrix = new JsonSlurper().parse(new File(root, 'testing/blockus-matrix.json'))
+def target = matrix.groups.find { it.id == (findProperty('compatGroup') ?: '1.21.1') }
+if (target == null) throw new GradleException('Unknown compatGroup')
+def modern = target.compile.startsWith('26.')
+apply plugin: modern ? 'net.fabricmc.fabric-loom' : 'net.fabricmc.fabric-loom-remap'
+apply plugin: 'maven-publish'
+version = matrix.modVersion
+group = 'com.jacob0225'
+base { archivesName = "conduit-fabric-${target.id}" }
+layout.buildDirectory.set(file("build/${target.id}"))
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(25)
+    withSourcesJar()
+}
+tasks.withType(JavaCompile).configureEach { options.release = target.java as Integer }
+repositories {
+    maven {
+        url = 'https://libraries.minecraft.net/'
+        metadataSources { mavenPom(); artifact() }
+    }
+    maven { url = 'https://maven.terraformersmc.com/' }
+    maven { url = 'https://api.modrinth.com/maven' }
+}
+loom {
+    splitEnvironmentSourceSets()
+    mods {
+        conduit {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+    runs {
+        client {
+            runDir("run/${target.id}")
+            if (project.hasProperty('testServer')) {
+                programArgs '--username', 'ConduitTest', '--quickPlayMultiplayer', project.property('testServer')
+            }
+        }
+    }
+}
+dependencies {
+    minecraft "com.mojang:minecraft:${target.compile}"
+    if (!modern) mappings loom.officialMojangMappings()
+    add(modern ? 'implementation' : 'modImplementation', 'net.fabricmc:fabric-loader:0.19.5')
+    add(modern ? 'implementation' : 'modImplementation', "net.fabricmc.fabric-api:fabric-api:${target.api}")
+    add(modern ? 'compileOnly' : 'modCompileOnly', "maven.modrinth:modmenu:${target.menu}")
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+if (target.source == '26.3') sourceSets.test.java.srcDir(file('../sources/26.3/src/test/java'))
+tasks.named('test') { useJUnitPlatform() }
+// Loom directs LWJGL to Central; Mojang's patched FreeType is artifact-only.
+repositories.withType(MavenArtifactRepository).configureEach { repository ->
+    if (repository.url.toString().contains('repo.maven.apache.org')) {
+        repository.artifactUrls 'https://libraries.minecraft.net/'
+        repository.metadataSources { mavenPom(); artifact() }
+    }
+}
+def generated = layout.buildDirectory.dir('compat-sources')
+tasks.register('prepareCompat', Exec) {
+    inputs.dir(file("../sources/${target.source}/src"))
+    inputs.dir(file('../shared'))
+    inputs.file(new File(root, 'testing/blockus-matrix.json'))
+    inputs.file('prepare.py')
+    outputs.dir(generated)
+    commandLine 'python3', file('prepare.py'), target.id, generated.get().asFile
+}
+sourceSets.main.java.setSrcDirs([generated.map { it.dir('main/java') }])
+sourceSets.main.resources.setSrcDirs([generated.map { it.dir('main/resources') }])
+sourceSets.client.java.setSrcDirs([generated.map { it.dir('client/java') }])
+sourceSets.client.resources.setSrcDirs([generated.map { it.dir('client/resources') }])
+tasks.withType(JavaCompile).configureEach { dependsOn 'prepareCompat' }
+tasks.withType(ProcessResources).configureEach { dependsOn 'prepareCompat' }
+tasks.named('sourcesJar') { dependsOn 'prepareCompat' }
+tasks.named('jar') {
+    from sourceSets.client.output
+    from(file("../sources/${target.source}/THIRD_PARTY_NOTICES.md"))
+    from(file("../sources/${target.source}/LICENSE"))
+}

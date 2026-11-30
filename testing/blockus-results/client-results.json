@@ -1,0 +1,115 @@
+[
+  {
+    "minecraft": "1.21.1",
+    "family": "1.21.1",
+    "download": true,
+    "join": true,
+    "jar_sha256": "53e752bccc8cf09af569391ead8f036f4f4d7ccd7be9980b1c602d61991ec575"
+  },
+  {
+    "minecraft": "1.21.2",
+    "family": "1.21.2-1.21.4",
+    "download": false,
+    "join": true,
+    "scope": "Conduit only; Blockus metadata incompatible",
+    "jar_sha256": "edd0b1f655d37c0b89f36b5b1d30a10c999060fdac7b5690c1fa139b287eda1f"
+  },
+  {
+    "minecraft": "1.21.9",
+    "family": "1.21.9-1.21.10",
+    "download": true,
+    "join": true,
+    "jar_sha256": "6db20aaff41ed642813df6b58d5b7f02e07ccd2324f40ba217ef234591ee4526"
+  },
+  {
+    "minecraft": "1.21.3",
+    "family": "1.21.2-1.21.4",
+    "download": true,
+    "join": true,
+    "jar_sha256": "edd0b1f655d37c0b89f36b5b1d30a10c999060fdac7b5690c1fa139b287eda1f"
+  },
+  {
+    "minecraft": "1.21.4",
+    "family": "1.21.2-1.21.4",
+    "download": true,
+    "join": true,
+    "jar_sha256": "edd0b1f655d37c0b89f36b5b1d30a10c999060fdac7b5690c1fa139b287eda1f"
+  },
+  {
+    "minecraft": "1.21.10",
+    "family": "1.21.9-1.21.10",
+    "download": true,
+    "join": true,
+    "jar_sha256": "6db20aaff41ed642813df6b58d5b7f02e07ccd2324f40ba217ef234591ee4526"
+  },
+  {
+    "minecraft": "1.21.5",
+    "family": "1.21.5",
+    "download": true,
+    "join": true,
+    "jar_sha256": "7a55ec48025050e350ce225a33a85936279c400c3ac816efa3dbe93134748e88"
+  },
+  {
+    "minecraft": "1.21.11",
+    "family": "1.21.11",
+    "download": true,
+    "join": true,
+    "jar_sha256": "f6c92b3d1db081f1b31728ecf95b2bc3f9828ceb0e1860ed07bb26f2f59f72cf"
+  },
+  {
+    "minecraft": "1.21.6",
+    "family": "1.21.6-1.21.8",
+    "download": true,
+    "join": true,
+    "jar_sha256": "7ed6faf4b84f68cf6db9aeba246cf964ecdc16ca973fa9a4051d46b6bb9d8202"
+  },
+  {
+    "minecraft": "26.1",
+    "family": "26.1.x",
+    "download": true,
+    "join": true,
+    "jar_sha256": "5d08aa8a4b131bfc04537ea04e686a09c46c3763e5d7129ff78fc97d34d63cf0"
+  },
+  {
+    "minecraft": "1.21.7",
+    "family": "1.21.6-1.21.8",
+    "download": true,
+    "join": true,
+    "jar_sha256": "7ed6faf4b84f68cf6db9aeba246cf964ecdc16ca973fa9a4051d46b6bb9d8202"
+  },
+  {
+    "minecraft": "26.1.1",
+    "family": "26.1.x",
+    "download": true,
+    "join": true,
+    "jar_sha256": "5d08aa8a4b131bfc04537ea04e686a09c46c3763e5d7129ff78fc97d34d63cf0"
+  },
+  {
+    "minecraft": "1.21.8",
+    "family": "1.21.6-1.21.8",
+    "download": true,
+    "join": true,
+    "jar_sha256": "7ed6faf4b84f68cf6db9aeba246cf964ecdc16ca973fa9a4051d46b6bb9d8202"
+  },
+  {
+    "minecraft": "26.1.2",
+    "family": "26.1.x",
+    "download": true,
+    "join": true,
+    "jar_sha256": "5d08aa8a4b131bfc04537ea04e686a09c46c3763e5d7129ff78fc97d34d63cf0"
+  },
+  {
+    "minecraft": "26.2",
+    "family": "26.2",
+    "download": true,
+    "join": true,
+    "jar_sha256": "1a09976415d9a9afd0430531ce28d29a0b8039ef8a458e202a109d4c8888c3bb"
+  },
+  {
+    "minecraft": "26.3",
+    "family": "26.3",
+    "download": true,
+    "join": true,
+    "jar_sha256": "989beecaeb16a6864cc328773fd082d5aebc74c37ffed94c2b9ddc56f225e6ef"
+  }
+]

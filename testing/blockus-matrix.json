@@ -1,0 +1,688 @@
+{
+  "modVersion": "2.0.0",
+  "groups": [
+    {
+      "id": "1.21.1",
+      "versions": [
+        "1.21.1"
+      ],
+      "source": "1.21.1",
+      "compile": "1.21.1",
+      "range": [
+        "1.21.1"
+      ],
+      "java": 21,
+      "api": "0.116.18+1.21.1",
+      "menu": "11.0.5"
+    },
+    {
+      "id": "1.21.4",
+      "versions": [
+        "1.21.4"
+      ],
+      "source": "1.21.1",
+      "compile": "1.21.2",
+      "range": [
+        "1.21.4"
+      ],
+      "java": 21,
+      "api": "0.106.1+1.21.2",
+      "menu": "12.0.1",
+      "testedGroup": "1.21.2-1.21.4"
+    },
+    {
+      "id": "1.21.5",
+      "versions": [
+        "1.21.5"
+      ],
+      "source": "1.21.1",
+      "compile": "1.21.5",
+      "range": [
+        "1.21.5"
+      ],
+      "java": 21,
+      "api": "0.128.2+1.21.5",
+      "menu": "14.0.2"
+    },
+    {
+      "id": "1.21.8",
+      "versions": [
+        "1.21.8"
+      ],
+      "source": "1.21.1",
+      "compile": "1.21.6",
+      "range": [
+        "1.21.8"
+      ],
+      "java": 21,
+      "api": "0.128.2+1.21.6",
+      "menu": "15.0.2",
+      "testedGroup": "1.21.6-1.21.8"
+    },
+    {
+      "id": "1.21.10",
+      "versions": [
+        "1.21.10"
+      ],
+      "source": "26.2",
+      "compile": "1.21.9",
+      "range": [
+        "1.21.10"
+      ],
+      "java": 21,
+      "api": "0.134.1+1.21.9",
+      "menu": "16.0.1",
+      "testedGroup": "1.21.9-1.21.10"
+    },
+    {
+      "id": "1.21.11",
+      "versions": [
+        "1.21.11"
+      ],
+      "source": "26.2",
+      "compile": "1.21.11",
+      "range": [
+        "1.21.11"
+      ],
+      "java": 21,
+      "api": "0.141.6+1.21.11",
+      "menu": "17.0.1"
+    },
+    {
+      "id": "26.1.x",
+      "versions": [
+        "26.1",
+        "26.1.1",
+        "26.1.2"
+      ],
+      "source": "26.2",
+      "compile": "26.1",
+      "range": [
+        "26.1",
+        "26.1.1",
+        "26.1.2"
+      ],
+      "java": 25,
+      "api": "0.155.3+26.1.2",
+      "menu": "18.0.2"
+    },
+    {
+      "id": "26.2",
+      "versions": [
+        "26.2"
+      ],
+      "source": "26.2",
+      "compile": "26.2",
+      "range": [
+        "26.2"
+      ],
+      "java": 25,
+      "api": "0.161.0+26.2",
+      "menu": "20.0.3"
+    },
+    {
+      "id": "26.3",
+      "versions": [
+        "26.3"
+      ],
+      "source": "26.3",
+      "compile": "26.3",
+      "range": [
+        "26.3"
+      ],
+      "java": 25,
+      "api": "0.167.0+26.3",
+      "menu": "21.0.1"
+    }
+  ],
+  "targets": [
+    {
+      "minecraft": "1.21.1",
+      "group": "1.21.1",
+      "api": "0.116.18+1.21.1",
+      "blockus": {
+        "game_versions": [
+          "1.21.1"
+        ],
+        "loaders": [
+          "fabric"
+        ],
+        "environment": "client_and_server",
+        "id": "BduJoveu",
+        "project_id": "zFiY2Go0",
+        "author_id": "jXQGQruw",
+        "featured": false,
+        "name": "Blockus 2.9.18+1.21.1",
+        "version_number": "2.9.18+1.21.1",
+        "changelog": "* Fixed wrong item required to unlock the beveled glass pane recipe\n* Fixed wrong item required to unlock the stained lit redstone lamps recipes\n* Fixed wrong item required to unlock the rough sandstone recipes\n* Fixed wrong boats recipes categories\n* Fixed wrong dyed stone brick walls, copper walls, beveled glass panes, hedges & barriers recipes categories\n* Fixed wrong redstone lamps, redstone sand, redstone lantern, redstone lantern block, redstone o lantern, redstone bricks & amethyst lamp recipes categories\n* Fixed wrong lit redstone lamps alt recipe name\n",
+        "changelog_url": null,
+        "date_published": "2026-06-26T15:23:24.048506Z",
+        "downloads": 4122,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "fnoDWSJG",
+            "hashes": {
+              "sha1": "5867957abcc1c175471b52c33bfe8cc926cc4fe4",
+              "sha512": "edcdcc54a8773216899e2105b05833e117da47b48feef70566723e162fdeee79d5098f2de39d2febed43b4244cacf18184f024e52fd797661f249a330162ff4c"
+            },
+            "url": "https://cdn.modrinth.com/data/zFiY2Go0/versions/BduJoveu/blockus-2.9.18%2B1.21.1.jar",
+            "filename": "blockus-2.9.18+1.21.1.jar",
+            "primary": true,
+            "size": 6833701,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "P7dR8mSH",
+            "file_name": null,
+            "dependency_type": "required"
+          }
+        ]
+      }
+    },
+    {
+      "minecraft": "1.21.4",
+      "group": "1.21.4",
+      "api": "0.119.4+1.21.4",
+      "blockus": {
+        "game_versions": [
+          "1.21.4"
+        ],
+        "loaders": [
+          "fabric"
+        ],
+        "environment": "client_and_server",
+        "id": "pcwd0T3G",
+        "project_id": "zFiY2Go0",
+        "author_id": "jXQGQruw",
+        "featured": false,
+        "name": "Blockus 2.11.4+1.21.4",
+        "version_number": "2.11.4+1.21.4",
+        "changelog": "* All normal obsidian full blocks and glowing obsidian can now be used as nether portal frame.\n  * Added `nether_portal_frame_blocks` block tag\n* Lanterns, Hanging Signs & Bells can now be placed under horizontally placed wooden posts.\n* Renamed every small hedges into hedges\n  * Changed `azalea_small_hedge_flowers` ID into `flowering_azalea_hedge`\n  * Renamed `small_hedges` tags into `hedges`\n* Changed `[wood]_small_logs/stems` IDs into `small_[wood]_logs/stems`\n* Changed `rainbow_petal` ID into `rainbow_petals`\n* Improved hedges block and model to make them more visually consistent (Hedges already placed will need to be updated)\n* Hedges can now connect to leaves\n* Changed Redstone Lamps textures\n* Added Black Redstone Lamp for consistency\n* Added Light Gray Stone Bricks for consistency (slightly lighter than stone bricks)\n",
+        "changelog_url": null,
+        "date_published": "2025-07-12T21:15:10.585227Z",
+        "downloads": 1101,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "SPMYD8Sl",
+            "hashes": {
+              "sha512": "8ec66d700f8d63cbfacac48028323be41f426bbc68601d5aa09ecd5b297fed0dece1bc245f5d2a53ec78e362c9ee1ea9e92974ce6871a385a626878ad23c4545",
+              "sha1": "74f7126f3c9d926c2d6d92c00849a33d6c57e57b"
+            },
+            "url": "https://cdn.modrinth.com/data/zFiY2Go0/versions/pcwd0T3G/blockus-2.11.4%2B1.21.4.jar",
+            "filename": "blockus-2.11.4+1.21.4.jar",
+            "primary": true,
+            "size": 6741303,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "P7dR8mSH",
+            "file_name": null,
+            "dependency_type": "required"
+          }
+        ]
+      }
+    },
+    {
+      "minecraft": "1.21.5",
+      "group": "1.21.5",
+      "api": "0.128.2+1.21.5",
+      "blockus": {
+        "game_versions": [
+          "1.21.5"
+        ],
+        "loaders": [
+          "fabric"
+        ],
+        "environment": "client_and_server",
+        "id": "jrUt1DR3",
+        "project_id": "zFiY2Go0",
+        "author_id": "jXQGQruw",
+        "featured": false,
+        "name": "Blockus 2.12.0+1.21.5",
+        "version_number": "2.12.0+1.21.5",
+        "changelog": "* Updated to 1.21.5\n* Added fallen white oak in biomes with white oak trees.\n* Leaf litters now generate under every naturally generated white oak trees, even in plains.\n* Wandering Trader now sells 8 White Oak Logs as a special offer.\n* Rainbow Rose now spread using bone meal.\n* Iron blocks now makes iron sounds.\n* Changed Rainbow Petals ID from `rainbow_petal` to `rainbow_petals`\n",
+        "changelog_url": null,
+        "date_published": "2025-04-06T14:22:34.442306Z",
+        "downloads": 4763,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "vr0f3DhM",
+            "hashes": {
+              "sha1": "138a8ffef31d46cce95b35ba05625f1431f1e1b1",
+              "sha512": "df3fb03e783b03abcea332a22692a46144ffdb72225735588661f5d9132729e07dda071938a63e58c5fb8bcd47bf0f280173a31e1cd4fc34d5017e9ccae7e410"
+            },
+            "url": "https://cdn.modrinth.com/data/zFiY2Go0/versions/jrUt1DR3/blockus-2.12.0%2B1.21.5.jar",
+            "filename": "blockus-2.12.0+1.21.5.jar",
+            "primary": true,
+            "size": 6700224,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "P7dR8mSH",
+            "file_name": null,
+            "dependency_type": "required"
+          }
+        ]
+      }
+    },
+    {
+      "minecraft": "1.21.8",
+      "group": "1.21.8",
+      "api": "0.136.1+1.21.8",
+      "blockus": {
+        "game_versions": [
+          "1.21.6",
+          "1.21.7",
+          "1.21.8"
+        ],
+        "loaders": [
+          "fabric"
+        ],
+        "environment": "client_and_server",
+        "id": "RQPxlHhj",
+        "project_id": "zFiY2Go0",
+        "author_id": "jXQGQruw",
+        "featured": false,
+        "name": "Blockus 2.13.2+1.21.8",
+        "version_number": "2.13.2+1.21.8",
+        "changelog": "* Fixed a crash caused by incompatibility with mods that add new colors/dyes. [#361](https://github.com/Brandcraf06/Blockus/issues/361)\n",
+        "changelog_url": null,
+        "date_published": "2025-10-03T08:50:41.960839Z",
+        "downloads": 2306,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "5GWwmYlb",
+            "hashes": {
+              "sha512": "46c564cc4c3eb86201aaa4e6d7772e8cf36307113f1c191f1758b7dd3db9edca6d1902ab50fd4d0603b378c9cc05f44312f47519c3376bf44da098b27ec2db92",
+              "sha1": "18e919427049ae79b0ba00634a416cfd7af31ddd"
+            },
+            "url": "https://cdn.modrinth.com/data/zFiY2Go0/versions/RQPxlHhj/blockus-2.13.2%2B1.21.8.jar",
+            "filename": "blockus-2.13.2+1.21.8.jar",
+            "primary": true,
+            "size": 6746655,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "P7dR8mSH",
+            "file_name": null,
+            "dependency_type": "required"
+          }
+        ]
+      }
+    },
+    {
+      "minecraft": "1.21.10",
+      "group": "1.21.10",
+      "api": "0.138.4+1.21.10",
+      "blockus": {
+        "game_versions": [
+          "1.21.10",
+          "1.21.9"
+        ],
+        "loaders": [
+          "fabric"
+        ],
+        "environment": "client_and_server",
+        "id": "LuDiztuA",
+        "project_id": "zFiY2Go0",
+        "author_id": "jXQGQruw",
+        "featured": false,
+        "name": "Blockus 2.14.1+1.21.10",
+        "version_number": "2.14.1+1.21.10",
+        "changelog": "* Added `enableAsphaltSprint` gamerule to enable or disable the sprint effect given when on asphalt blocks (default to `true`)\n",
+        "changelog_url": null,
+        "date_published": "2025-10-30T22:38:59.587729Z",
+        "downloads": 4614,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "kaXSjXiM",
+            "hashes": {
+              "sha512": "836d2384d1252e928899e3a3b1b9bf5d7684ca3a97a7af5eb93bdb49cb2d43ef9c6d45fb85af3d10dfac7c8f907d07b43fe979fa393bb24db21d28daeb121302",
+              "sha1": "2a54b9d32882a762aee115a5b9bb6b4b6d0cf334"
+            },
+            "url": "https://cdn.modrinth.com/data/zFiY2Go0/versions/LuDiztuA/blockus-2.14.1%2B1.21.10.jar",
+            "filename": "blockus-2.14.1+1.21.10.jar",
+            "primary": true,
+            "size": 6845581,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "P7dR8mSH",
+            "file_name": null,
+            "dependency_type": "required"
+          }
+        ]
+      }
+    },
+    {
+      "minecraft": "1.21.11",
+      "group": "1.21.11",
+      "api": "0.141.6+1.21.11",
+      "blockus": {
+        "game_versions": [
+          "1.21.11"
+        ],
+        "loaders": [
+          "fabric"
+        ],
+        "environment": "client_and_server",
+        "id": "nxBSSxhg",
+        "project_id": "zFiY2Go0",
+        "author_id": "jXQGQruw",
+        "featured": false,
+        "name": "Blockus 2.15.3+1.21.11",
+        "version_number": "2.15.3+1.21.11",
+        "changelog": "* Fixed concrete brick stairs/slabs/wall missing crafting recipes\n* Updated zh translations by SolidBlock\n",
+        "changelog_url": null,
+        "date_published": "2026-04-13T12:27:42.272910Z",
+        "downloads": 6004,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "LEreuvLG",
+            "hashes": {
+              "sha512": "ebe9dda3b0ce343dec45943937958ea145771b634b233a913a0ac39d9a4f6843b8623f364066748f2494d002e479a10f8436d2cd2d9c22dc27383474cc511f15",
+              "sha1": "576cb1a797cffdee9600bfb156f2864811d669b4"
+            },
+            "url": "https://cdn.modrinth.com/data/zFiY2Go0/versions/nxBSSxhg/blockus-2.15.3%2B1.21.11.jar",
+            "filename": "blockus-2.15.3+1.21.11.jar",
+            "primary": true,
+            "size": 7024028,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "P7dR8mSH",
+            "file_name": null,
+            "dependency_type": "required"
+          }
+        ]
+      }
+    },
+    {
+      "minecraft": "26.1",
+      "group": "26.1.x",
+      "api": "0.155.3+26.1.2",
+      "blockus": {
+        "game_versions": [
+          "26.1",
+          "26.1.1",
+          "26.1.2"
+        ],
+        "loaders": [
+          "fabric"
+        ],
+        "environment": "client_and_server",
+        "id": "3PDsWy7W",
+        "project_id": "zFiY2Go0",
+        "author_id": "jXQGQruw",
+        "featured": false,
+        "name": "Blockus 2.16.9+26.1.2",
+        "version_number": "2.16.9+26.1.2",
+        "changelog": "* Changed every Amethyst blocks textures\n* Changed every Marble blocks textures (primarily the color palette)\n* Tweaked/Fixed some blocks textures like sandstones blocks or lines blocks (primarily the color palette)\n* Changed mod icon\n* Added pt_br translation by Leirbag\n",
+        "changelog_url": null,
+        "date_published": "2026-11-11T16:56:51.205835Z",
+        "downloads": 208,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "vL6nEWKl",
+            "hashes": {
+              "sha512": "68bd662437bab1ab0382c2d9d311a725979df12ce555309e76afca620b3d5cff485604c85966b6dd00f30fad7344c4b923267ec66746da7a53f8a20d2233a7c8",
+              "sha1": "84bf00b39c9d4866cad33c6a4dc2cab598d9bebf"
+            },
+            "url": "https://cdn.modrinth.com/data/zFiY2Go0/versions/3PDsWy7W/blockus-2.16.9%2B26.1.2.jar",
+            "filename": "blockus-2.16.9+26.1.2.jar",
+            "primary": true,
+            "size": 7219061,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "P7dR8mSH",
+            "file_name": null,
+            "dependency_type": "required"
+          }
+        ]
+      }
+    },
+    {
+      "minecraft": "26.1.1",
+      "group": "26.1.x",
+      "api": "0.155.3+26.1.2",
+      "blockus": {
+        "game_versions": [
+          "26.1",
+          "26.1.1",
+          "26.1.2"
+        ],
+        "loaders": [
+          "fabric"
+        ],
+        "environment": "client_and_server",
+        "id": "3PDsWy7W",
+        "project_id": "zFiY2Go0",
+        "author_id": "jXQGQruw",
+        "featured": false,
+        "name": "Blockus 2.16.9+26.1.2",
+        "version_number": "2.16.9+26.1.2",
+        "changelog": "* Changed every Amethyst blocks textures\n* Changed every Marble blocks textures (primarily the color palette)\n* Tweaked/Fixed some blocks textures like sandstones blocks or lines blocks (primarily the color palette)\n* Changed mod icon\n* Added pt_br translation by Leirbag\n",
+        "changelog_url": null,
+        "date_published": "2026-11-11T16:56:51.205835Z",
+        "downloads": 208,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "vL6nEWKl",
+            "hashes": {
+              "sha512": "68bd662437bab1ab0382c2d9d311a725979df12ce555309e76afca620b3d5cff485604c85966b6dd00f30fad7344c4b923267ec66746da7a53f8a20d2233a7c8",
+              "sha1": "84bf00b39c9d4866cad33c6a4dc2cab598d9bebf"
+            },
+            "url": "https://cdn.modrinth.com/data/zFiY2Go0/versions/3PDsWy7W/blockus-2.16.9%2B26.1.2.jar",
+            "filename": "blockus-2.16.9+26.1.2.jar",
+            "primary": true,
+            "size": 7219061,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "P7dR8mSH",
+            "file_name": null,
+            "dependency_type": "required"
+          }
+        ]
+      }
+    },
+    {
+      "minecraft": "26.1.2",
+      "group": "26.1.x",
+      "api": "0.155.3+26.1.2",
+      "blockus": {
+        "game_versions": [
+          "26.1",
+          "26.1.1",
+          "26.1.2"
+        ],
+        "loaders": [
+          "fabric"
+        ],
+        "environment": "client_and_server",
+        "id": "3PDsWy7W",
+        "project_id": "zFiY2Go0",
+        "author_id": "jXQGQruw",
+        "featured": false,
+        "name": "Blockus 2.16.9+26.1.2",
+        "version_number": "2.16.9+26.1.2",
+        "changelog": "* Changed every Amethyst blocks textures\n* Changed every Marble blocks textures (primarily the color palette)\n* Tweaked/Fixed some blocks textures like sandstones blocks or lines blocks (primarily the color palette)\n* Changed mod icon\n* Added pt_br translation by Leirbag\n",
+        "changelog_url": null,
+        "date_published": "2026-11-11T16:56:51.205835Z",
+        "downloads": 208,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "vL6nEWKl",
+            "hashes": {
+              "sha512": "68bd662437bab1ab0382c2d9d311a725979df12ce555309e76afca620b3d5cff485604c85966b6dd00f30fad7344c4b923267ec66746da7a53f8a20d2233a7c8",
+              "sha1": "84bf00b39c9d4866cad33c6a4dc2cab598d9bebf"
+            },
+            "url": "https://cdn.modrinth.com/data/zFiY2Go0/versions/3PDsWy7W/blockus-2.16.9%2B26.1.2.jar",
+            "filename": "blockus-2.16.9+26.1.2.jar",
+            "primary": true,
+            "size": 7219061,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "P7dR8mSH",
+            "file_name": null,
+            "dependency_type": "required"
+          }
+        ]
+      }
+    },
+    {
+      "minecraft": "26.2",
+      "group": "26.2",
+      "api": "0.161.0+26.2",
+      "blockus": {
+        "game_versions": [
+          "26.2"
+        ],
+        "loaders": [
+          "fabric"
+        ],
+        "environment": "client_and_server",
+        "id": "iwZqpTdb",
+        "project_id": "zFiY2Go0",
+        "author_id": "jXQGQruw",
+        "featured": false,
+        "name": "Blockus 2.17.6+26.2",
+        "version_number": "2.17.6+26.2",
+        "changelog": "* Changed every Amethyst blocks textures\n* Changed every Marble blocks textures (primarily the color palette)\n* Tweaked/Fixed some blocks textures like sandstones blocks or lines blocks (primarily the color palette)\n* Changed mod icon\n* Added pt_br translation by Leirbag\n",
+        "changelog_url": null,
+        "date_published": "2026-11-11T16:58:05.563716Z",
+        "downloads": 400,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "dkTqA4bG",
+            "hashes": {
+              "sha512": "9f19e5a1ec07507d3fce78dc68f898ad6478db1fefc919b6ea2f7821f5df1d79b2f534bc20de8491aab55243eeaeb4a45ed643bb74f8268b754a164076ecc456",
+              "sha1": "ddd392d9db8fda2ce3d02c66c74729e281385512"
+            },
+            "url": "https://cdn.modrinth.com/data/zFiY2Go0/versions/iwZqpTdb/blockus-2.17.6%2B26.2.jar",
+            "filename": "blockus-2.17.6+26.2.jar",
+            "primary": true,
+            "size": 7358761,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "P7dR8mSH",
+            "file_name": null,
+            "dependency_type": "required"
+          }
+        ]
+      }
+    },
+    {
+      "minecraft": "26.3",
+      "group": "26.3",
+      "api": "0.167.0+26.3",
+      "blockus": {
+        "game_versions": [
+          "26.3"
+        ],
+        "loaders": [
+          "fabric"
+        ],
+        "environment": "client_and_server",
+        "id": "9sJXowK1",
+        "project_id": "zFiY2Go0",
+        "author_id": "jXQGQruw",
+        "featured": false,
+        "name": "Blockus 2.18.4+26.3",
+        "version_number": "2.18.4+26.3",
+        "changelog": "* Changed every Amethyst blocks textures\n* Changed every Marble blocks textures (primarily the color palette)\n* Tweaked/Fixed some blocks textures like sandstones blocks or lines blocks (primarily the color palette)\n* Changed mod icon\n* Added pt_br translation by Leirbag\n",
+        "changelog_url": null,
+        "date_published": "2026-11-11T16:59:27.269003Z",
+        "downloads": 995,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "vI75sG5i",
+            "hashes": {
+              "sha1": "139d2c89ff888ac8c347b91958aeca6b395a053a",
+              "sha512": "8099816ac9f7f2680252fa76c3b7dc8b0af8d3f160660c349766aa34453fd11b4fdf59f5e6134cec7295a6c080e02b5d28171a374bc942cfd5a6fad5b1e96268"
+            },
+            "url": "https://cdn.modrinth.com/data/zFiY2Go0/versions/9sJXowK1/blockus-2.18.4%2B26.3.jar",
+            "filename": "blockus-2.18.4+26.3.jar",
+            "primary": true,
+            "size": 7419566,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "P7dR8mSH",
+            "file_name": null,
+            "dependency_type": "required"
+          }
+        ]
+      }
+    }
+  ]
+}

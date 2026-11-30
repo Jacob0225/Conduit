@@ -1,10 +1,11 @@
 # Conduit + Hotwire experiment
 
-Separate Fabric project copies live in `fabric/1.21.1`, `fabric/26.2`, and
-`fabric/26.3`. Normal Fabric and NeoForge projects are untouched. These jars
-have the `-hotwire-experimental` version suffix. Install one in place of normal
-Conduit, never alongside it. Install the official matching Hotwire jar yourself;
-Hotwire is optional and is neither copied into Conduit nor bundled.
+Fabric has been promoted out of this experiment into
+[`Conduit Fabric`](../../Conduit%20Fabric/README.md), version 2.0.0.
+Its current build is in `Conduit Fabric/current`, source templates are in
+`Conduit Fabric/sources`, and the previous standalone Fabric projects are in
+`Conduit Fabric/old`. Forge and NeoForge experiments remain here unchanged.
+Install the official matching Hotwire jar separately; it is not bundled.
 
 The upstream repository was downloaded into `upstream/` at commit
 `b65d1527b234dfff1234043692054cc87061cc69` (0.9.5.4-beta).
@@ -45,7 +46,7 @@ testing is required before distributing these experimental jars.
 
 | Folder | Loader / toolchain | Java | Status |
 | --- | --- | --- | --- |
-| `fabric/26.3`, `fabric/26.2`, `fabric/1.21.1` | Fabric Loom | 25 / 25 / 21 | build |
+| `../../Conduit Fabric/current` | Fabric Loom | 25 / 21 | promoted, version 2.0.0 |
 | `neoforge/26.2`, `neoforge/1.21.1` | ModDevGradle | 25 / 21 | build |
 | `forge/1.21.1` | ForgeGradle 7 | 21 | build |
 | `forge/26.2` | ForgeGradle 7 (EventBus 7) | 25 | build |

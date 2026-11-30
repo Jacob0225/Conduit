@@ -1,0 +1,144 @@
+[
+  {
+    "minecraft": "1.21.2",
+    "family": "1.21.2-1.21.3",
+    "test": "dedicated-server",
+    "passed": false,
+    "error": "Server exited with code 1:\nStarting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture\n[21:39:43] [main/INFO]: Loading Minecraft 1.21.2 with Fabric Loader 0.19.5\n[21:39:43] [main/WARN]: Mod resolution failed\n[21:39:43] [main/INFO]: Immediate reason: [HARD_DEP_INCOMPATIBLE_PRESELECTED blockus 2.10.1+1.21.3 {depends minecraft @ [>=1.21.3 <=1.21.4]}, ROOT_FORCELOAD_SINGLE blockus 2.10.1+1.21.3]\n[21:39:43] [main/INFO]: Reason: [HARD_DEP blockus 2.10.1+1.21.3 {depends minecraft @ [>=1.21.3 <=1.21.4]}]\n[21:39:43] [main/INFO]: SERVER environment disabled: [fabric-model-loading-api-v1, fabric-renderer-api-v1, fabric-keybindings-v0, fabric-client-tags-api-v1, fabric-rendering-v0, fabric-screen-api-v1, fabric-sound-api-v1, fabric-key-binding-api-v1, fabric-rendering-v1, fabric-renderer-indigo, fabric-blockrenderlayer-v1]\n[21:39:43] [main/INFO]: Fix: add [], remove [], replace [[blockus 2.10.1+1.21.3] -> add:blockus 1 ([(-\u221e,\u221e)])]\n[21:39:43] [main/ERROR]: Incompatible mods found!\nnet.fabricmc.loader.impl.FormattedException: Some of your mods are incompatible with the game or each other!\nA potential solution has been determined, this may resolve your problem:\n\t - Replace mod 'Blockus' (blockus) 2.10.1+1.21.3 with any version that is compatible with:\n\t\t - minecraft 1.21.2\nMore details:\n\t - Mod 'Blockus' (blockus) 2.10.1+1.21.3 requires any version between 1.21.3 (inclusive) and 1.21.4 (inclusive) of 'Minecraft' (minecraft), but only the wrong version is present: 1.21.2!\n\tat net.fabricmc.loader.impl.FormattedException.ofLocalized(FormattedException.java:51) ~[fabric-loader-0.19.5.jar:?]\n\tat net.fabricmc.loader.impl.FabricLoaderImpl.load(FabricLoaderImpl.java:202) ~[fabric-loader-0.19.5.jar:?]\n\tat net.fabricmc.loader.impl.launch.knot.Knot.init(Knot.java:142) ~[fabric-loader-0.19.5.jar:?]\n\tat net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:66) [fabric-loader-0.19.5.jar:?]\n\tat net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) [fabric-loader-0.19.5.jar:?]\n\tat net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) [fabric-loader-0.19.5.jar:?]\n\tat net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) [fabric-server-launch.jar:1.1.2]"
+  },
+  {
+    "minecraft": "1.21.5",
+    "family": "1.21.5",
+    "test": "dedicated-server",
+    "passed": true,
+    "jar": "conduit-fabric-1.21.5-1.1.1-hotwire-experimental.jar",
+    "jar_sha256": "7a55ec48025050e350ce225a33a85936279c400c3ac816efa3dbe93134748e88",
+    "blockus": "2.12.0+1.21.5"
+  },
+  {
+    "minecraft": "1.21.6",
+    "family": "1.21.6-1.21.8",
+    "test": "dedicated-server",
+    "passed": true,
+    "jar": "conduit-fabric-1.21.6-1.21.8-1.1.1-hotwire-experimental.jar",
+    "jar_sha256": "7ed6faf4b84f68cf6db9aeba246cf964ecdc16ca973fa9a4051d46b6bb9d8202",
+    "blockus": "2.13.2+1.21.8"
+  },
+  {
+    "minecraft": "1.21.7",
+    "family": "1.21.6-1.21.8",
+    "test": "dedicated-server",
+    "passed": true,
+    "jar": "conduit-fabric-1.21.6-1.21.8-1.1.1-hotwire-experimental.jar",
+    "jar_sha256": "7ed6faf4b84f68cf6db9aeba246cf964ecdc16ca973fa9a4051d46b6bb9d8202",
+    "blockus": "2.13.2+1.21.8"
+  },
+  {
+    "minecraft": "1.21.8",
+    "family": "1.21.6-1.21.8",
+    "test": "dedicated-server",
+    "passed": true,
+    "jar": "conduit-fabric-1.21.6-1.21.8-1.1.1-hotwire-experimental.jar",
+    "jar_sha256": "7ed6faf4b84f68cf6db9aeba246cf964ecdc16ca973fa9a4051d46b6bb9d8202",
+    "blockus": "2.13.2+1.21.8"
+  },
+  {
+    "minecraft": "1.21.9",
+    "family": "1.21.9-1.21.10",
+    "test": "dedicated-server",
+    "passed": true,
+    "jar": "conduit-fabric-1.21.9-1.21.10-1.1.1-hotwire-experimental.jar",
+    "jar_sha256": "6db20aaff41ed642813df6b58d5b7f02e07ccd2324f40ba217ef234591ee4526",
+    "blockus": "2.14.1+1.21.10"
+  },
+  {
+    "minecraft": "1.21.10",
+    "family": "1.21.9-1.21.10",
+    "test": "dedicated-server",
+    "passed": true,
+    "jar": "conduit-fabric-1.21.9-1.21.10-1.1.1-hotwire-experimental.jar",
+    "jar_sha256": "6db20aaff41ed642813df6b58d5b7f02e07ccd2324f40ba217ef234591ee4526",
+    "blockus": "2.14.1+1.21.10"
+  },
+  {
+    "minecraft": "1.21.11",
+    "family": "1.21.11",
+    "test": "dedicated-server",
+    "passed": true,
+    "jar": "conduit-fabric-1.21.11-1.1.1-hotwire-experimental.jar",
+    "jar_sha256": "f6c92b3d1db081f1b31728ecf95b2bc3f9828ceb0e1860ed07bb26f2f59f72cf",
+    "blockus": "2.15.3+1.21.11"
+  },
+  {
+    "minecraft": "26.1",
+    "family": "26.1.x",
+    "test": "dedicated-server",
+    "passed": true,
+    "jar": "conduit-fabric-26.1.x-1.1.1-hotwire-experimental.jar",
+    "jar_sha256": "5d08aa8a4b131bfc04537ea04e686a09c46c3763e5d7129ff78fc97d34d63cf0",
+    "blockus": "2.16.9+26.1.2"
+  },
+  {
+    "minecraft": "26.1.1",
+    "family": "26.1.x",
+    "test": "dedicated-server",
+    "passed": true,
+    "jar": "conduit-fabric-26.1.x-1.1.1-hotwire-experimental.jar",
+    "jar_sha256": "5d08aa8a4b131bfc04537ea04e686a09c46c3763e5d7129ff78fc97d34d63cf0",
+    "blockus": "2.16.9+26.1.2"
+  },
+  {
+    "minecraft": "26.1.2",
+    "family": "26.1.x",
+    "test": "dedicated-server",
+    "passed": true,
+    "jar": "conduit-fabric-26.1.x-1.1.1-hotwire-experimental.jar",
+    "jar_sha256": "5d08aa8a4b131bfc04537ea04e686a09c46c3763e5d7129ff78fc97d34d63cf0",
+    "blockus": "2.16.9+26.1.2"
+  },
+  {
+    "minecraft": "26.2",
+    "family": "26.2",
+    "test": "dedicated-server",
+    "passed": true,
+    "jar": "conduit-fabric-26.2-1.1.1-hotwire-experimental.jar",
+    "jar_sha256": "1a09976415d9a9afd0430531ce28d29a0b8039ef8a458e202a109d4c8888c3bb",
+    "blockus": "2.17.6+26.2"
+  },
+  {
+    "minecraft": "1.21.1",
+    "family": "1.21.1",
+    "test": "dedicated-server",
+    "passed": true,
+    "jar": "conduit-fabric-1.21.1-1.1.1-hotwire-experimental.jar",
+    "jar_sha256": "53e752bccc8cf09af569391ead8f036f4f4d7ccd7be9980b1c602d61991ec575",
+    "blockus": "2.9.18+1.21.1"
+  },
+  {
+    "minecraft": "1.21.3",
+    "family": "1.21.2-1.21.4",
+    "test": "dedicated-server",
+    "passed": true,
+    "jar": "conduit-fabric-1.21.2-1.21.4-1.1.1-hotwire-experimental.jar",
+    "jar_sha256": "edd0b1f655d37c0b89f36b5b1d30a10c999060fdac7b5690c1fa139b287eda1f",
+    "blockus": "2.10.1+1.21.3"
+  },
+  {
+    "minecraft": "1.21.4",
+    "family": "1.21.2-1.21.4",
+    "test": "dedicated-server",
+    "passed": true,
+    "jar": "conduit-fabric-1.21.2-1.21.4-1.1.1-hotwire-experimental.jar",
+    "jar_sha256": "edd0b1f655d37c0b89f36b5b1d30a10c999060fdac7b5690c1fa139b287eda1f",
+    "blockus": "2.11.4+1.21.4"
+  },
+  {
+    "minecraft": "26.3",
+    "family": "26.3",
+    "test": "dedicated-server",
+    "passed": true,
+    "jar": "conduit-fabric-26.3-1.1.1-hotwire-experimental.jar",
+    "jar_sha256": "989beecaeb16a6864cc328773fd082d5aebc74c37ffed94c2b9ddc56f225e6ef",
+    "blockus": "2.18.4+26.3"
+  }
+]

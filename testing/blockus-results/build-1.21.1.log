@@ -1,0 +1,20 @@
+
+> Configure project :
+Fabric Loom: 1.15.5
+
+> Task :prepareCompat
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :compileClientJava
+> Task :processClientResources
+> Task :clientClasses
+> Task :jar
+> Task :processIncludeJars
+> Task :sourcesJar
+> Task :remapSourcesJar
+> Task :remapJar
+> Task :assemble
+
+BUILD SUCCESSFUL in 3s
+10 actionable tasks: 10 executed

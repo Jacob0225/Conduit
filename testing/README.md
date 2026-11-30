@@ -1,5 +1,11 @@
 # Conduit server test matrix
 
+Current Fabric 2.0.0 builds live in `Conduit Fabric/current`; see
+`Conduit Fabric/README.md` for their supported-version matrix and build commands.
+The Fabric entries in `servers.json` below intentionally refer to the archived
+standalone projects in `Conduit Fabric/old`. Their historical versions and test
+evidence are preserved rather than relabeled as 2.0.0.
+
 This harness builds Conduit, downloads the official Minecraft server jars and
 dedicated-server loaders, installs each matching Conduit jar, starts every server, checks
 the diagnostic and manifest HTTP endpoints, and stops each server cleanly.
@@ -13,7 +19,7 @@ The first run downloads a substantial amount of data. Downloads are cached in
 - Java 17, 21, and 25 for the current matrix. The harness automatically finds
   JDKs in the normal Linux, macOS, and Windows installation folders.
 - Internet access for the first run.
-- Enough disk space for eight modded server installations.
+- Enough disk space for nine modded server installations.
 
 If a JDK is installed somewhere unusual, set its location explicitly:
 

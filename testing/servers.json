@@ -1,7 +1,7 @@
 [
   {
     "id": "fabric-1.20.1",
-    "project": "Conduit Fabric/1.20.1",
+    "project": "Conduit Fabric/old/1.20.1",
     "loader": "fabric",
     "minecraft": "1.20.1",
     "loaderVersion": "0.16.14",
@@ -13,7 +13,7 @@
   },
   {
     "id": "fabric-1.21.1",
-    "project": "Conduit Fabric/1.21.1",
+    "project": "Conduit Fabric/old/1.21.1",
     "loader": "fabric",
     "minecraft": "1.21.1",
     "loaderVersion": "0.18.5",
@@ -24,7 +24,7 @@
   },
   {
     "id": "fabric-26.1",
-    "project": "Conduit Fabric/Latest",
+    "project": "Conduit Fabric/old/26.2",
     "loader": "fabric",
     "minecraft": "26.1",
     "loaderVersion": "0.18.5",
@@ -65,7 +65,7 @@
   },
   {
     "id": "fabric-26.2",
-    "project": "Conduit Fabric/Latest",
+    "project": "Conduit Fabric/old/26.2",
     "loader": "fabric",
     "minecraft": "26.2",
     "loaderVersion": "0.18.5",
@@ -83,5 +83,16 @@
     "java": 25,
     "minecraftPort": 25608,
     "conduitPort": 30608
+  },
+  {
+    "id": "fabric-26.3",
+    "project": "Conduit Fabric/old/26.3",
+    "loader": "fabric",
+    "minecraft": "26.3",
+    "loaderVersion": "0.19.5",
+    "fabricApiVersion": "0.160.5+26.3",
+    "java": 25,
+    "minecraftPort": 25609,
+    "conduitPort": 30609
   }
 ]

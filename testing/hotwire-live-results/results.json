@@ -1,0 +1,156 @@
+[
+  {
+    "minecraft": "1.21.2",
+    "family": "1.21.2-1.21.4",
+    "live_join": false,
+    "status": "Current Hotwire 0.9.6.3 does not support this exact Minecraft version; older releases not verified"
+  },
+  {
+    "minecraft": "1.21.6",
+    "family": "1.21.6-1.21.8",
+    "live_join": false,
+    "status": "Current Hotwire 0.9.6.3 does not support this exact Minecraft version; older releases not verified"
+  },
+  {
+    "minecraft": "1.21.7",
+    "family": "1.21.6-1.21.8",
+    "live_join": false,
+    "status": "Current Hotwire 0.9.6.3 does not support this exact Minecraft version; older releases not verified"
+  },
+  {
+    "minecraft": "1.21.9",
+    "family": "1.21.9-1.21.10",
+    "live_join": false,
+    "status": "Current Hotwire 0.9.6.3 does not support this exact Minecraft version; older releases not verified"
+  },
+  {
+    "minecraft": "26.1",
+    "family": "26.1.x",
+    "live_join": true,
+    "client_pid": 3240016,
+    "hotwire": "0.9.6.3-beta+mc26.1-26.3",
+    "hotwire_sha1": "358f13f23ff32516f271b5b5e94eea8b4d18e2ea",
+    "jar_sha256": "e6a43c6adcd52fbce64fe4bcef72938413a545e1b8e64705c52b402a286ca098",
+    "same_process": true,
+    "status": "joined with initially absent Blockus, without restarting"
+  },
+  {
+    "minecraft": "1.21.4",
+    "family": "1.21.2-1.21.4",
+    "live_join": true,
+    "client_pid": 3241641,
+    "hotwire": "0.9.6.3-beta+mc1.21.1-1.21.11",
+    "hotwire_sha1": "b7f511f51625c6017b6a052d7cae38924ec05a2b",
+    "jar_sha256": "03f89ff39d3111305214e96a610a939df8f30bb31565ec01de09eb72b460df46",
+    "same_process": true,
+    "status": "joined with initially absent Blockus, without restarting"
+  },
+  {
+    "minecraft": "26.1.1",
+    "family": "26.1.x",
+    "live_join": true,
+    "client_pid": 3241806,
+    "hotwire": "0.9.6.3-beta+mc26.1-26.3",
+    "hotwire_sha1": "358f13f23ff32516f271b5b5e94eea8b4d18e2ea",
+    "jar_sha256": "e6a43c6adcd52fbce64fe4bcef72938413a545e1b8e64705c52b402a286ca098",
+    "same_process": true,
+    "status": "joined with initially absent Blockus, without restarting"
+  },
+  {
+    "minecraft": "1.21.3",
+    "family": "1.21.2-1.21.4",
+    "live_join": false,
+    "client_pid": 3243214,
+    "hotwire": "0.8.0-beta.485",
+    "hotwire_sha1": "b1b5a901f48db7bad16816ffec771373067e6f58",
+    "jar_sha256": "03f89ff39d3111305214e96a610a939df8f30bb31565ec01de09eb72b460df46"
+  },
+  {
+    "minecraft": "1.21.5",
+    "family": "1.21.5",
+    "live_join": true,
+    "client_pid": 3244341,
+    "hotwire": "0.9.6.3-beta+mc1.21.1-1.21.11",
+    "hotwire_sha1": "b7f511f51625c6017b6a052d7cae38924ec05a2b",
+    "jar_sha256": "99cafcce4531b0a58db732b40f9c59e7b18b3dae54cdc52e2546633a52031a3b",
+    "same_process": true,
+    "status": "joined with initially absent Blockus, without restarting"
+  },
+  {
+    "minecraft": "26.1.2",
+    "family": "26.1.x",
+    "live_join": true,
+    "client_pid": 3244479,
+    "hotwire": "0.9.6.3-beta+mc26.1-26.3",
+    "hotwire_sha1": "358f13f23ff32516f271b5b5e94eea8b4d18e2ea",
+    "jar_sha256": "e6a43c6adcd52fbce64fe4bcef72938413a545e1b8e64705c52b402a286ca098",
+    "same_process": true,
+    "status": "joined with initially absent Blockus, without restarting"
+  },
+  {
+    "minecraft": "1.21.8",
+    "family": "1.21.6-1.21.8",
+    "live_join": true,
+    "client_pid": 3246262,
+    "hotwire": "0.9.6.3-beta+mc1.21.1-1.21.11",
+    "hotwire_sha1": "b7f511f51625c6017b6a052d7cae38924ec05a2b",
+    "jar_sha256": "f9bc6cdec3960f94dc8b30a3fbaed7e50ff49cfe4242b3cf3b76fc4ca0b7ebb9",
+    "same_process": true,
+    "status": "joined with initially absent Blockus, without restarting"
+  },
+  {
+    "minecraft": "26.2",
+    "family": "26.2",
+    "live_join": true,
+    "client_pid": 3246683,
+    "hotwire": "0.9.6.3-beta+mc26.1-26.3",
+    "hotwire_sha1": "358f13f23ff32516f271b5b5e94eea8b4d18e2ea",
+    "jar_sha256": "865f8c1f869b1a9def01db09831a95bb09dd657851708e2cb49c62b4de7fca2d",
+    "same_process": true,
+    "status": "joined with initially absent Blockus, without restarting"
+  },
+  {
+    "minecraft": "1.21.10",
+    "family": "1.21.9-1.21.10",
+    "live_join": true,
+    "client_pid": 3248805,
+    "hotwire": "0.9.6.3-beta+mc1.21.1-1.21.11",
+    "hotwire_sha1": "b7f511f51625c6017b6a052d7cae38924ec05a2b",
+    "jar_sha256": "ee6162187463b069deca6fef2d7d8f64afc494e8807c332f3eada5435136cd17",
+    "same_process": true,
+    "status": "joined with initially absent Blockus, without restarting"
+  },
+  {
+    "minecraft": "26.3",
+    "family": "26.3",
+    "live_join": true,
+    "client_pid": 3249849,
+    "hotwire": "0.9.6.3-beta+mc26.1-26.3",
+    "hotwire_sha1": "358f13f23ff32516f271b5b5e94eea8b4d18e2ea",
+    "jar_sha256": "989beecaeb16a6864cc328773fd082d5aebc74c37ffed94c2b9ddc56f225e6ef",
+    "same_process": true,
+    "status": "joined with initially absent Blockus, without restarting"
+  },
+  {
+    "minecraft": "1.21.11",
+    "family": "1.21.11",
+    "live_join": true,
+    "client_pid": 3251671,
+    "hotwire": "0.9.6.3-beta+mc1.21.1-1.21.11",
+    "hotwire_sha1": "b7f511f51625c6017b6a052d7cae38924ec05a2b",
+    "jar_sha256": "f39cc82a8fa321cd214f9b638739ab814713cacc5100318ed3933fe8a9378243",
+    "same_process": true,
+    "status": "joined with initially absent Blockus, without restarting"
+  },
+  {
+    "minecraft": "1.21.1",
+    "family": "1.21.1",
+    "live_join": true,
+    "client_pid": 3252676,
+    "hotwire": "0.9.6.3-beta+mc1.21.1-1.21.11",
+    "hotwire_sha1": "b7f511f51625c6017b6a052d7cae38924ec05a2b",
+    "jar_sha256": "9979c6eb1564e2fa84927aff1777cd4853f6d13a27885cf4bfa6ed2358241c38",
+    "same_process": true,
+    "status": "joined with initially absent Blockus, without restarting"
+  }
+]
