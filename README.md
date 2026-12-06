@@ -42,19 +42,30 @@ config/conduit/
 
 ---
 
-## 3. Write your mod list (`manifest.json`)
+## 3. Create your mod list (`manifest.json`)
 
-Open `config/conduit/manifest.json`. Each mod needs its **Modrinth slug** and
-whether it's **required**:
+### Using the Manifest Builder (recommended)
+
+The [Conduit Manifest Builder](https://jacob0225.github.io/Conduit/manifest-builder.html)
+provides an easy way to create your server's mod list without manually editing JSON.
+
+Once you've created your manifest, save it as `manifest.json` in your
+server's `config/conduit/` folder.
+
+### Manual configuration
+
+If you prefer to configure your mod list manually, open
+`config/conduit/manifest.json`. Each mod needs its **Modrinth slug**
+and whether it's **required**:
 
 ```json
 {
   "schemaVersion": 2,
   "serverName": "My Conduit Server",
   "mods": [
-    { "slug": "create",        "required": true  },
-    { "slug": "jei",           "required": true  },
-    { "slug": "jade",          "required": false }
+    { "slug": "create","required": true  },
+    { "slug": "jei","required": true  },
+    { "slug": "jade","required": false }
   ]
 }
 ```
