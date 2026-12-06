@@ -17,7 +17,16 @@ repositories {
 dependencies {
     compileOnly "com.velocitypowered:velocity-api:${project.velocity_api_version}"
     annotationProcessor "com.velocitypowered:velocity-api:${project.velocity_api_version}"
+    // Velocity provides Gson to plugins; it is not bundled into this jar.
+    compileOnly 'com.google.code.gson:gson:2.11.0'
+    testImplementation 'com.google.code.gson:gson:2.11.0'
+    testImplementation "com.velocitypowered:velocity-api:${project.velocity_api_version}"
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
+
+test { useJUnitPlatform() }
 
 java {
     toolchain.languageVersion = JavaLanguageVersion.of(21)

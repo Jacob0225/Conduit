@@ -1,0 +1,22 @@
+{
+  "minecraft": "26.3",
+  "backend_running": false,
+  "plugin_sha256": "d3b76c16c62ed537c8a32d28cc3b60c086c7003e84b1ef05f020d94f37dabb96",
+  "passed": true,
+  "manifest": {
+    "schemaVersion": 1,
+    "manifestVersion": 1,
+    "serverName": "Proxy-only Conduit test",
+    "mods": [
+      {
+        "modId": "blockus",
+        "displayName": "Blockus",
+        "requiredVersion": "2.18.4+26.3",
+        "required": true,
+        "modrinthProjectId": "zFiY2Go0",
+        "hashAlgorithm": "SHA-512",
+        "expectedHash": "8099816ac9f7f2680252fa76c3b7dc8b0af8d3f160660c349766aa34453fd11b4fdf59f5e6134cec7295a6c080e02b5d28171a374bc942cfd5a6fad5b1e96268"
+      }
+    ]
+  }
+}

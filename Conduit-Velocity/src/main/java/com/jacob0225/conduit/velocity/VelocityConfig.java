@@ -21,13 +21,20 @@ final class VelocityConfig {
     private final int httpPort;
     private final String publicBaseUrl;
     private final Map<String, String> hostUrls;
+    private final String bindAddress;
+    private final String minecraftVersion;
+    private final String modLoader;
 
     private VelocityConfig(boolean enabled, int httpPort, String publicBaseUrl,
-                           Map<String, String> hostUrls) {
+                           Map<String, String> hostUrls, String bindAddress,
+                           String minecraftVersion, String modLoader) {
         this.enabled = enabled;
         this.httpPort = httpPort;
         this.publicBaseUrl = publicBaseUrl;
         this.hostUrls = Map.copyOf(hostUrls);
+        this.bindAddress = bindAddress;
+        this.minecraftVersion = minecraftVersion;
+        this.modLoader = modLoader;
     }
 
     static VelocityConfig load(Path dataDirectory, Logger logger) {
@@ -53,7 +60,15 @@ final class VelocityConfig {
             String url = baseUrl(values.getProperty(key), key, logger);
             if (!host.isEmpty() && !url.isEmpty()) hostUrls.put(host, url);
         }
-        return new VelocityConfig(enabled, port, baseUrl, hostUrls);
+        String bind = values.getProperty("bindAddress", "0.0.0.0").trim();
+        if (bind.isEmpty()) throw new IllegalArgumentException("bindAddress must not be empty");
+        String minecraft = values.getProperty("minecraftVersion", "26.3").trim();
+        if (!minecraft.matches("[0-9A-Za-z][0-9A-Za-z.+_-]{0,63}"))
+            throw new IllegalArgumentException("Invalid minecraftVersion");
+        String loader = values.getProperty("modLoader", "fabric").trim().toLowerCase(Locale.ROOT);
+        if (!java.util.Set.of("fabric", "neoforge", "forge", "quilt").contains(loader))
+            throw new IllegalArgumentException("modLoader must be fabric, neoforge, forge, or quilt");
+        return new VelocityConfig(enabled, port, baseUrl, hostUrls, bind, minecraft, loader);
     }
 
     private static void writeDefaults(Path path) throws IOException {
@@ -61,8 +76,11 @@ final class VelocityConfig {
             writer.write("# Conduit Velocity companion configuration\n");
             writer.write("# Clients without Conduit are always allowed to continue.\n\n");
             writer.write("enabled=true\n\n");
-            writer.write("# Used when publicBaseUrl is blank.\n");
+            writer.write("# Velocity itself serves /manifest.json on this address and port.\n");
+            writer.write("bindAddress=0.0.0.0\n");
             writer.write("httpPort=" + DEFAULT_HTTP_PORT + "\n\n");
+            writer.write("# Match the clients/backend; the proxy cannot infer a Minecraft mod version.\n");
+            writer.write("minecraftVersion=26.3\nmodLoader=fabric\n\n");
             writer.write("# Leave blank to use http://<hostname-the-player-joined>:<httpPort>.\n");
             writer.write("# This is the client-facing address, not the backend server address.\n");
             writer.write("publicBaseUrl=\n\n");
@@ -74,6 +92,11 @@ final class VelocityConfig {
     boolean enabled() {
         return enabled;
     }
+
+    String bindAddress() { return bindAddress; }
+    int httpPort() { return httpPort; }
+    String minecraftVersion() { return minecraftVersion; }
+    String modLoader() { return modLoader; }
 
     Endpoint endpointFor(String joinedHost) {
         String host = normalizeHost(joinedHost);
@@ -110,7 +133,7 @@ final class VelocityConfig {
                 return value;
             }
         } catch (IllegalArgumentException ignored) {}
-        logger.warn("Ignoring invalid {}='{}'; expected an HTTP(S) base URL", key, raw);
+        logger.warn("Ignoring invalid {}; expected an HTTP(S) base URL without credentials/query/fragment", key);
         return "";
     }
 

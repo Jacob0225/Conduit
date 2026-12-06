@@ -11,6 +11,7 @@ final class ConduitProtocol {
     private ConduitProtocol() {}
 
     static byte[] advertisement(int port, String publicBaseUrl) {
+        if (port < 1 || port > 65535) throw new IllegalArgumentException("HTTP port out of range");
         byte[] url = publicBaseUrl.getBytes(StandardCharsets.UTF_8);
         if (url.length > 2048) {
             throw new IllegalArgumentException("publicBaseUrl exceeds 2048 UTF-8 bytes");

@@ -9,6 +9,7 @@ import com.velocitypowered.api.event.connection.PreLoginEvent;
 import com.velocitypowered.api.event.player.ServerLoginPluginMessageEvent;
 import com.velocitypowered.api.event.proxy.ProxyInitializeEvent;
 import com.velocitypowered.api.event.proxy.ProxyPingEvent;
+import com.velocitypowered.api.event.proxy.ProxyShutdownEvent;
 import com.velocitypowered.api.plugin.Plugin;
 import com.velocitypowered.api.plugin.annotation.DataDirectory;
 import com.velocitypowered.api.proxy.LoginPhaseConnection;
@@ -25,8 +26,8 @@ import java.util.concurrent.ConcurrentHashMap;
 @Plugin(
         id = "conduit-velocity",
         name = "Conduit Velocity",
-        version = "1.1.0",
-        description = "Velocity login bridge for the optional Conduit client mod",
+        version = "2.0.0",
+        description = "Standalone Conduit manifest server and client login discovery",
         authors = {"jacob0225"}
 )
 public final class ConduitVelocityPlugin {
@@ -37,6 +38,7 @@ public final class ConduitVelocityPlugin {
     private final Path dataDirectory;
     private final Map<String, Byte> pendingStatuses = new ConcurrentHashMap<>();
     private volatile VelocityConfig config;
+    private volatile ManifestHttpServer manifestServer;
 
     @Inject
     public ConduitVelocityPlugin(Logger logger, @DataDirectory Path dataDirectory) {
@@ -46,9 +48,24 @@ public final class ConduitVelocityPlugin {
 
     @Subscribe
     public void onProxyInitialize(ProxyInitializeEvent event) {
-        config = VelocityConfig.load(dataDirectory, logger);
-        logger.info("Conduit Velocity initialized; optional login discovery is {}",
-                config.enabled() ? "enabled" : "disabled");
+        try {
+            VelocityConfig loaded = VelocityConfig.load(dataDirectory, logger);
+            if (!loaded.enabled()) {
+                logger.info("Conduit Velocity is disabled");
+                return;
+            }
+            byte[] manifest;
+            try (ModrinthResolver resolver = new ModrinthResolver(loaded.minecraftVersion(), loaded.modLoader())) {
+                manifest = ProxyManifest.load(dataDirectory.resolve("manifest.json"), resolver::resolve, logger);
+            }
+            manifestServer = new ManifestHttpServer(loaded.bindAddress(), loaded.httpPort(), manifest);
+            manifestServer.start();
+            config = loaded; // Advertise only a fully initialized endpoint.
+            logger.info("Conduit Velocity 2.0.0 serves its own manifest on {}:{}; backend Conduit is not required",
+                    loaded.bindAddress(), loaded.httpPort());
+        } catch (Exception e) {
+            logger.error("Conduit manifest startup failed; discovery is disabled. Fix the plugin config/manifest and restart Velocity.", e);
+        }
     }
 
     @Subscribe
@@ -116,6 +133,14 @@ public final class ConduitVelocityPlugin {
     @Subscribe
     public void onDisconnect(DisconnectEvent event) {
         pendingStatuses.remove(key(event.getPlayer().getUsername()));
+    }
+
+    @Subscribe
+    public void onProxyShutdown(ProxyShutdownEvent event) {
+        config = null;
+        ManifestHttpServer server = manifestServer;
+        if (server != null) server.close();
+        pendingStatuses.clear();
     }
 
     private static String key(String username) {
