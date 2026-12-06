@@ -14,7 +14,7 @@ the client side.
 
 | | |
 |---|---|
-| **Server** | A Fabric or NeoForge server running Minecraft **1.20.1**, **1.21.1** or **26.1** |
+| **Server** | A Fabric or NeoForge server running a supported Minecraft version |
 | **Conduit jar** | The jar that matches your loader *and* Minecraft version (for example `conduit-neoforge-1.1.0.jar` for NeoForge 1.21.1) |
 | **A free TCP port** | Conduit runs a small web endpoint, **25566** by default, alongside the normal Minecraft port |
 | **Internet access** | The server looks up each mod on Modrinth (`api.modrinth.com`) when it starts |
